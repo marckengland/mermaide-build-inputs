@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "repository": "marckengland/mermaide-build-inputs",
+  "targetsSha256": "9f2ce57ae2634a4af46dfd1963516c5e969af93256bbb7cbbe18a92582ee0e19",
+  "directory": "graph/9f2ce57ae2634a4a",
+  "tag": "graph-inputs-9f2ce57ae2634a4a",
+  "assets": [
+    {
+      "target": "darwin-arm64",
+      "filename": "mermaide-graph",
+      "assetName": "darwin-arm64--mermaide-graph",
+      "bytes": 61331954,
+      "sha256": "175aeea0e1c292d9e14e6d9ae806f57b871d73e4e0652afe34d02f0adba8689a"
+    },
+    {
+      "target": "darwin-arm64",
+      "filename": "graph-receipt.json",
+      "assetName": "darwin-arm64--graph-receipt.json",
+      "bytes": 1295170,
+      "sha256": "4c42768791335415f7c2d230ff556c7194249f15c61aadb85f1930ecee9cc025"
+    },
+    {
+      "target": "darwin-arm64",
+      "filename": "graph-notices.txt",
+      "assetName": "darwin-arm64--graph-notices.txt",
+      "bytes": 317835,
+      "sha256": "56fbeefdaa36645b7e5b2395a10d37939b6c01d7153ae3f0a17cb15b3987d1ae"
+    },
+    {
+      "target": "linux-arm64",
+      "filename": "mermaide-graph",
+      "assetName": "linux-arm64--mermaide-graph",
+      "bytes": 60847616,
+      "sha256": "e15b15a3d4ec9610073757973c96fac88752e9745d757a09925bbad64c126602"
+    },
+    {
+      "target": "linux-arm64",
+      "filename": "graph-receipt.json",
+      "assetName": "linux-arm64--graph-receipt.json",
+      "bytes": 964174,
+      "sha256": "26360c406a1bd5ba096c8d5c88f059356544898633df490abbd4f7c7f55c041a"
+    },
+    {
+      "target": "linux-arm64",
+      "filename": "graph-notices.txt",
+      "assetName": "linux-arm64--graph-notices.txt",
+      "bytes": 429604,
+      "sha256": "d037b817276df6df7ff2d79917caced1870950cbc6f6f672853351e42e10ba0e"
+    },
+    {
+      "target": "linux-x64",
+      "filename": "mermaide-graph",
+      "assetName": "linux-x64--mermaide-graph",
+      "bytes": 62261576,
+      "sha256": "dd2b6d7352e719c8dc2e8f6952085f0c5baf4f486ea596940f2b39f9765a12ad"
+    },
+    {
+      "target": "linux-x64",
+      "filename": "graph-receipt.json",
+      "assetName": "linux-x64--graph-receipt.json",
+      "bytes": 969498,
+      "sha256": "a450cc777fb62183580bbe5f8a38b1830cd2c52fca8c83e4d9a02fd796e0b624"
+    },
+    {
+      "target": "linux-x64",
+      "filename": "graph-notices.txt",
+      "assetName": "linux-x64--graph-notices.txt",
+      "bytes": 434695,
+      "sha256": "d67b2c7ac7f618d2d7156206fe138ba854bb2d0ad50b5943e428aacab4387c5d"
+    },
+    {
+      "target": "win32-arm64",
+      "filename": "mermaide-graph.exe",
+      "assetName": "win32-arm64--mermaide-graph.exe",
+      "bytes": 60995072,
+      "sha256": "7b5b13c52b087098abe138e03a60ecfbdc89e4d3eee42b76cd4ff7a59ae33737"
+    },
+    {
+      "target": "win32-arm64",
+      "filename": "graph-receipt.json",
+      "assetName": "win32-arm64--graph-receipt.json",
+      "bytes": 1040535,
+      "sha256": "5ae9cc07268e1fd6283277f03c22944ed1b22309cdbace433530165e7c5135b1"
+    },
+    {
+      "target": "win32-arm64",
+      "filename": "graph-notices.txt",
+      "assetName": "win32-arm64--graph-notices.txt",
+      "bytes": 439777,
+      "sha256": "d02e35f50bbfe8734d7aa4a407d0b7a839656eb5d9435e4f3e3546e5f81f9d52"
+    },
+    {
+      "target": "win32-x64",
+      "filename": "mermaide-graph.exe",
+      "assetName": "win32-x64--mermaide-graph.exe",
+      "bytes": 62924288,
+      "sha256": "b10224ff1c3becf3c11574fb514ce1f96585406352e5eebae5a5c632c529c780"
+    },
+    {
+      "target": "win32-x64",
+      "filename": "graph-receipt.json",
+      "assetName": "win32-x64--graph-receipt.json",
+      "bytes": 1095650,
+      "sha256": "c7d17a529a26d4872725ecaf3e6958ee1706b780b3297a32e2d290d3f14485a0"
+    },
+    {
+      "target": "win32-x64",
+      "filename": "graph-notices.txt",
+      "assetName": "win32-x64--graph-notices.txt",
+      "bytes": 444868,
+      "sha256": "de3721dd27a511892f24fc9c465724c6d6e48ddb62dc71a20b14af757fa262a8"
+    }
+  ]
+}
